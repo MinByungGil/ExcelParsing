@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/MRPG/Editor/Excel/UI/TabbedMenu-style.uss?fileID=7433441132597879392&amp;guid=09ce759f5de4b6b4981e5ac80fe64343&amp;type=3#TabbedMenu-style" />
+    <ui:VisualElement>
+        <ui:VisualElement name="tabs">
+            <ui:Label name="LondonTab" text="London" tabindex="0" class="tab currentlySelectedTab" />
+            <ui:Label name="ParisTab" text="Paris" tabindex="1" class="tab" />
+            <ui:Label name="OttawaTab" text="Ottawa" tabindex="2" class="tab" />
+        </ui:VisualElement>
+        <ui:VisualElement name="tabContent">
+            <ui:Label text="London is the capital city of England" name="LondonContent" />
+            <ui:Label text="Paris is the capital of France" name="ParisContent" class="unselectedContent" />
+            <ui:Label text="Ottawa is the capital of Canada" name="OttawaContent" class="unselectedContent" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

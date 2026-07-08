@@ -1,0 +1,22 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <ui:Template name="TabbedMenu-template" src="project://database/Assets/MRPG/Editor/Excel/UI/TabbedMenu-template.uxml?fileID=9197481963319205126&amp;guid=76c01a2bcc137404aa45ca70dcc91398&amp;type=3#TabbedMenu-template" />
+    <ui:Template name="ExcelPanel1" src="project://database/Assets/MRPG/Editor/Excel/UI/ExcelPanel1.uxml?fileID=9197481963319205126&amp;guid=82b073814b6a66348a31d5e13d49fff9&amp;type=3#ExcelPanel1" />
+    <ui:Template name="ExcelPanel2" src="project://database/Assets/MRPG/Editor/Excel/UI/ExcelPanelSetting.uxml?fileID=9197481963319205126&amp;guid=7f8a066d06f84694ea3a251d397f45f1&amp;type=3#ExcelPanelSetting" />
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1;">
+        <ui:VisualElement name="Tabs" style="flex-grow: 1; flex-direction: column; height: 61px; max-height: 100px;">
+            <ui:Instance template="TabbedMenu-template" />
+        </ui:VisualElement>
+        <ui:VisualElement name="TabPanel1" style="flex-grow: 1; position: relative; padding-top: 0; margin-top: 0;">
+            <ui:Instance template="ExcelPanel1" name="TemplateContainer" />
+        </ui:VisualElement>
+        <ui:VisualElement name="TabPanel2" style="flex-grow: 1; position: relative; margin-top: 20px; flex-direction: column;">
+            <ui:Instance template="ExcelPanel2" style="margin-top: 51px;">
+                <AttributeOverrides element-name="ExcelFilePath" binding-path="ExcelFilePath" />
+                <AttributeOverrides element-name="JsonFilePath" binding-path="JsonFilePath" />
+                <AttributeOverrides element-name="SOFilePath" binding-path="SOFilePath" />
+                <AttributeOverrides element-name="ClassFildPath" binding-path="ClassFilePath" />
+            </ui:Instance>
+        </ui:VisualElement>
+        <ui:VisualElement name="TabPanel3" style="flex-grow: 1; margin-top: 20px;" />
+    </ui:VisualElement>
+</ui:UXML>

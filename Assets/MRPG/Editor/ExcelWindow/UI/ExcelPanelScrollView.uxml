@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:VisualElement name="VisualElement" style="flex-grow: 1;">
+            <ui:ScrollView name="ScrollView" />
+            <ui:Label text="Log : " name="LabelLog" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 0; height: 50px; flex-direction: row;">
+            <ui:Button text="모두선택" name="BtnAllSelect" />
+            <ui:Button text="변환1" name="BtnParsing" />
+            <ui:Button text="스크립터블오브젝트" name="BtnScriptObj" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,21 @@
+:root {
+}
+
+.Path {
+}
+
+.my-button {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-width: 1px;
+    border-color: black;
+    font-size: 25px;
+}
+
+.my-button:hover {
+    background-color: rgb(253, 199, 199);
+}
+
+.my-button:active {
+    background-color: rgb(255, 105, 105);
+}

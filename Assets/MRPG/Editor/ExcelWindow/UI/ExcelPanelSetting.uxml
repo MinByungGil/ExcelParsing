@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/MRPG/Editor/ExcelWindow/UI/ExcelPanel.uss?fileID=7433441132597879392&amp;guid=ac0729bcf35f4db41bb206e47537f96d&amp;type=3#ExcelPanel" />
+    <ui:VisualElement data-source="project://database/Assets/MRPG/Editor/ExcelWindow/ExcelParsingSO.asset?fileID=11400000&amp;guid=647f2e8253380cf4a9d42e9d90998eb8&amp;type=2#ExcelParsingSO" name="VisualElement" style="flex-grow: 1;">
+        <ui:Label text="ExcelParsingSO 파일에 아래 값 저" />
+        <uie:ObjectField label="Object Field" name="ExcelSO" />
+        <ui:TextField label="엑셀경로" name="ExcelFilePath" binding-path="ExcelFilePath" class="Path" />
+        <ui:TextField label="Json 경로" name="JsonFilePath" binding-path="JsonFilePath" class="Path" />
+        <ui:TextField label="Class 경로" name="ClassFilePath" binding-path="ClassFildPath" class="Path" />
+    </ui:VisualElement>
+</ui:UXML>
